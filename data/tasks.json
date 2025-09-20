@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "Setup Database",
+    "description": "Configure PostgreSQL database",
+    "status": "todo",
+    "created_at": "2025-09-20T01:00:51.228523",
+    "completed_at": null,
+    "project_id": null,
+    "contributor_ids": []
+  },
+  {
+    "id": 2,
+    "title": "Test Task",
+    "description": "A test task",
+    "status": "completed",
+    "created_at": "2025-09-20T01:03:05.098348",
+    "completed_at": "2025-09-20T01:03:12.076535",
+    "project_id": 1,
+    "contributor_ids": [
+      1
+    ]
+  }
+]
